@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Votação SENAI - turma de Montador de Equipamentos Eletrônicos</title>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">S</div>
+
+      <div>
+        <strong>SENAI</strong>
+        <span>Votação de Projetos</span>
+      </div>
+    </div>
+
+    <div class="turma-tag">
+      turma de Montador de Equipamentos Eletrônicos
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="label">Apresentações técnicas</span>
+
+        <h1>Vote no melhor projeto da turma</h1>
+
+        <p>
+          Escolha o grupo que teve a melhor apresentação. Você pode votar apenas uma vez,
+          mas caso mude de ideia, é possível trocar seu voto.
+        </p>
+      </div>
+
+      <div class="hero-card">
+        <span>Status da votação</span>
+        <strong id="statusUsuario">Conectando...</strong>
+      </div>
+    </section>
+
+    <section class="section-header">
+      <div>
+        <h2>Projetos participantes</h2>
+        <p id="infoVoto">Carregando os grupos...</p>
+      </div>
+    </section>
+
+    <section id="listaGrupos" class="grupos-grid"></section>
+
+    <section class="confirm-area">
+      <button id="btnVotar" disabled>
+        Confirmar voto
+      </button>
+
+      <p id="mensagem"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    Sistema de votação desenvolvido para apresentações SENAI.
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
